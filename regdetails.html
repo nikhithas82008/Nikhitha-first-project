@@ -1,0 +1,31 @@
+<html>
+<head>
+<script>
+function test()
+{
+  var Fname=localStorage.getItem("Fname");
+  document.getElementById("details").innerHTML = "The Details entered by the user<br >"
+  document.getElementById("details").innerHTML += "The Fname is:<b>"+Fname+"</b><br>"
+
+  var Lname=localStorage.getItem("Lname");
+  document.getElementById("details").innerHTML +=" The Lname is:<b>"+Lname+"</b><br >"
+
+  var Email=localStorage.getItem("Email");
+  document.getElementById("details").innerHTML += "The Email is:<b>"+Email+"</b>"
+
+  var Phonenumber=localStorage.getItem("Phonenumber");
+  document.getElementById("details").innerHTML += "The Phonenumber is:<b>"+Phonenumber+"</b><br >"
+
+  var Address=localStorage.getItem("Address");
+  document.getElementById("details").innerHTML += "The Address is:<b>"+Address+"</b><br >"
+
+  var Gender=localStorage.getItem("Gender");
+  document.getElementById("details").innerHTML += "The Gender is:<b>"+Gender+"</b><br >"
+}
+</script>
+</head>
+<body onload="test()">
+<p id="details">
+</p>
+</body>
+</html>
