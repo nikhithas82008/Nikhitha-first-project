@@ -1,0 +1,141 @@
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body{
+  background-color:brown;
+}
+
+table{
+  
+   border-collapse:collapse;
+}
+td{
+   padding:8px;
+}
+.coloring{
+      background-color:green;
+      color:white;
+      padding:8px 15px;
+      border:none;
+}
+</style>
+<script>
+function check()
+{
+     var Fname=document.getElementById("Fname").value;
+     localStorage.setItem("Fname",Fname);
+     var res=Fname.match(/[a-zA-Z]+/);
+     alert(res);
+     if(!res)
+     {
+     	alert("Enter valid fname");
+     }
+     else	
+     alert("valid fname");
+
+     var Lname=document.getElementById("Lname").value;
+     localStorage.setItem("Lname",Lname);
+     var res=Lname.match(/[a-z A-Z]+/);
+     alert(res);
+     if(!res)
+     {
+     	alert("Enter valid lname");
+     }
+     else	
+     alert("valid lname");
+    
+
+     var Email=document.getElementById("Email").value;
+     localStorage.setItem("Email",Email);
+     var res=Email.match(/[a-zA-Z0-9]+@[a-zA-Z]+.[a-zA-Z]+/);
+     alert(res);
+     if(!res)
+     {
+     	alert("Enter valid email");
+     }
+     else
+     alert("valid email");
+     
+     var Phonenumber=document.getElementById("Phonenumber").value;
+     localStorage.setItem("Phonenumber",Phonenumber);
+     var res=Phonenumber.match(/[6-9][0-9]{9}/);
+     alert(res);
+     if(!res)
+     {
+     	alert("Enter valid phonenumber");
+     }
+     else	
+     alert("valid phonenumber");
+
+     var Address=document.getElementById("Address").value;
+     localStorage.setItem("Address",Address);
+     var res=Address.match(/[a-zA-Z]+/);
+     alert(res);
+     if(!res)
+     {
+     	alert("Enter valid address");
+     }
+     else
+     alert("valid address");
+     
+     var Gender=document.querySelector('input[name="Gender"]:checked');
+     localStorage.setItem("Gender",Gender);
+     var res=Gender.match(/[male|female]/);
+     alert(res);
+     if(!gender)
+     {
+     	alert("Enter valid Gender");
+     }
+     else
+     alert("valid Gender");
+
+}
+</script>
+</head>
+<body>
+<form action="regdetails.html" name="Reg.html">
+<center>
+<h1>Registration Form</h1>
+<table border="1" style=background-color:violet;>
+
+<tr>
+<td>Fname</td>
+<td><input type="text" name="Fname" id="Fname"></td>
+</tr>
+
+<tr>
+<td>Lname</td>
+<td><input type="text" name="Lname" id="Lname"></td>
+</tr>
+
+<tr>
+<td>Email:</td>
+<td><input type="text" name="Email" id="Email"></td>
+</tr>
+
+<tr>
+<td>Phonenumber</td>
+<td><input type="text" name="Phonenumber" id="Phonenumber"></td>
+</tr>
+
+<tr>
+<td>Address</td>
+<td><input type="text" name="Address" id="Address"></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td><input type="radio" name="Gender" id="male">male
+<input type="radio" name="Gender" id="female">female 
+</td>
+</tr>
+
+
+<td colspan="2" align="center">
+<input class="coloring" type="submit"  value="submit" onclick="check()">
+</td>
+</table>
+</form>
+</body>
+</html>          
