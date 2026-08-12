@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>Login Form</title>
+
+<style>
+body {
+   background-color:green;
+}
+
+table {
+   border-collapse: collapse;
+   background-color:skyblue;
+}
+
+td {
+  padding: 8px;
+}
+</style>
+
+<script>
+function check() {
+     var username = document.getElementById("username").value;
+     var password = document.getElementById("password").value;
+
+     if (username == "") {
+         alert("Enter Username");
+         return false;
+     }
+
+     if (password == "") {
+         alert("Enter Password");
+         return false;
+     }
+
+     var correctUsername = "nikhitha";
+     var correctPassword = "nikhitha3110";
+
+     if (username == correctUsername && password == correctPassword) {
+     localStorage.setItem("username", username);
+
+          alert("Login successful");
+          return true;
+     } 
+     else {
+          alert("Login unsuccessful");
+          return false;
+     }
+}
+</script>
+</head>
+
+<body>
+
+<center>
+<h1>Login Form</h1>
+
+<form action="logdetails.html" onsubmit="return check()">
+<table border="1">
+
+<tr>
+<td>Username</td>
+<td>
+<input type="text" id="username" name="username">
+</td>
+</tr>
+
+<tr>
+<td>Password</td>
+<td>
+<input type="password" id="password" name="password">
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="Login">
+</td>
+</tr>
+
+</table>
+</form>
+</center>
+</body>
+</html>
